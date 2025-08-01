@@ -1,0 +1,31 @@
+Creat Blue Runner by pygame
+About The Project:
+A fun platform game like Sonic made with Python and Pygame.
+You control a blue character that must jump from platform to platform.
+
+Technologies Used
+-Python
+-matplotlib
+-Pytorch
+-torchvision
+
+Levels
+The game has 3 levels with increasing difficulty:
+Level 1: Easy, Big platforms and few enemies
+Level 2: Medium, Smaller platforms and more enemies  
+Level 3: Hard, Small platforms and a lot of enemies
+
+Tips:
+-Collect yellow rings (10 points each)
+-Kill red enemies by jumping on them (50 points)
+-Reach the purple goal to finish the level (200 points)
+-Don't fall off the platforms!
+
+How to Run?
+Install dependencies:
+pip install Python pygame math
+
+Run the code:
+python Simple_GAN.py  
+
+Created by Matthew
